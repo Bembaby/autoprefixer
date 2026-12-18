@@ -1,0 +1,44 @@
+{
+  "options": {
+    "overrideBrowserslist": [
+      "IE 11"
+    ],
+    "grid": "no-autoplace"
+  },
+  "postcss": "8.5.35",
+  "cssnano": "5.1.15",
+  "terser": "5.44.0",
+  "input": "70bb1ce3c111a9e62daec0ffdd1f4a651d0b0926b19b67430f86b34441294361",
+  "versions": {
+    "before": {
+      "revision": "031cbe01dc3a1a5d530e9f767b44125ace801ca2",
+      "css": "ba66b1159c1e88a7af7e00e02c72c279efd9a514e72af8612246c8d4b3b38fef",
+      "bytes": 4846,
+      "cols": "1fr 1fr",
+      "rows": "182px 162px",
+      "html": {
+        "public": "9fdbbe6e2b1af68af94673b7afeb9a323dc2b4cd2fd073da05345fbf5ecfdc00"
+      }
+    },
+    "submitted": {
+      "revision": "18d5ee91b979d22f5d9181af91539ed454ea4cd2",
+      "css": "512886b2ffce8a03e98ff755694d56eac20f582265d28cca7606d88a5f97aef6",
+      "bytes": 4856,
+      "cols": "1fr 20px 1fr",
+      "rows": "182px 20px 162px",
+      "html": {
+        "public": "524fe03d5242acc16ca5af9e3682ffa464ab3c7079262f3ae83a329390919d4b"
+      }
+    },
+    "after": {
+      "revision": "85df64d469af854031a0409f0bf38ad6600b9c1c",
+      "css": "512886b2ffce8a03e98ff755694d56eac20f582265d28cca7606d88a5f97aef6",
+      "bytes": 4856,
+      "cols": "1fr 20px 1fr",
+      "rows": "182px 20px 162px",
+      "html": {
+        "public": "524fe03d5242acc16ca5af9e3682ffa464ab3c7079262f3ae83a329390919d4b"
+      }
+    }
+  }
+}

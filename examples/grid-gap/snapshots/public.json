@@ -1,0 +1,73 @@
+[
+  {
+    "name": "postcss/autoprefixer#1602",
+    "url": "https://github.com/postcss/autoprefixer/pull/1602",
+    "title": "Inherit grid gaps across reordered class selectors",
+    "base": "main",
+    "head": "18d5ee91b979d22f5d9181af91539ed454ea4cd2",
+    "state": "Open",
+    "checked": "2026-12-18 20:03 UTC",
+    "checks": [
+      {
+        "name": "Node.js 10 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 12 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 14 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 16 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 18 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 20 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 22 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js 24 Quick",
+        "state": "success"
+      },
+      {
+        "name": "Node.js Latest Full",
+        "state": "success"
+      }
+    ],
+    "waiting": false,
+    "discussion": "https://github.com/postcss/autoprefixer/pull/1602#issuecomment-7851696477",
+    "comments": 1,
+    "reviews": 0,
+    "threads": 0,
+    "decision": "",
+    "stale": false
+  },
+  {
+    "name": "postcss/autoprefixer#1596",
+    "url": "https://github.com/postcss/autoprefixer/pull/1596",
+    "title": "Preserve escaped URLs when prefixing image-set()",
+    "base": "main",
+    "head": "bfc1b74a9f0e7009329ae9b02544f610bbcdc6f5",
+    "state": "Merged",
+    "checked": "2026-12-14 20:59 UTC",
+    "checks": [],
+    "waiting": false,
+    "discussion": "https://github.com/postcss/autoprefixer/pull/1596",
+    "comments": 0,
+    "reviews": 0,
+    "threads": 0,
+    "decision": "",
+    "stale": false
+  }
+]

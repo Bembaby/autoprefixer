@@ -1,0 +1,14 @@
+{
+  "before": {
+    "folder": "autoprefixer-base",
+    "sha": "031cbe01dc3a1a5d530e9f767b44125ace801ca2"
+  },
+  "submitted": {
+    "folder": "autoprefixer-first",
+    "sha": "18d5ee91b979d22f5d9181af91539ed454ea4cd2"
+  },
+  "after": {
+    "folder": "autoprefixer",
+    "sha": "85df64d469af854031a0409f0bf38ad6600b9c1c"
+  }
+}

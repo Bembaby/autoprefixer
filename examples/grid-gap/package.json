@@ -1,0 +1,20 @@
+{
+  "name": "grid-gap-review-desk",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build the same pull request reader with three revisions of Autoprefixer",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/modern.cjs",
+    "test:selectors": "node tests/selectors.cjs"
+  },
+  "devDependencies": {
+    "ap-before": "https://codeload.github.com/postcss/autoprefixer/tar.gz/031cbe01dc3a1a5d530e9f767b44125ace801ca2",
+    "ap-submitted": "https://codeload.github.com/Bembaby/autoprefixer/tar.gz/18d5ee91b979d22f5d9181af91539ed454ea4cd2",
+    "ap-after": "https://codeload.github.com/Bembaby/autoprefixer/tar.gz/85df64d469af854031a0409f0bf38ad6600b9c1c",
+    "cssnano": "5.1.15",
+    "playwright": "1.65.1",
+    "postcss": "8.5.35",
+    "terser": "5.44.0"
+  }
+}

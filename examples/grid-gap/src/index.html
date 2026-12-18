@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review desk</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="brand"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M7 25V7m17 0v2q0 7-8 7H7" fill="none" stroke="currentColor" stroke-width="2.6"/><g stroke="currentColor" fill="white" stroke-width="2.6"><circle cx="7" cy="25" r="3.5"/><circle cx="7" cy="7" r="3.5"/><circle cx="24" cy="7" r="3.5"/></g></svg> Review desk</div>
+  <span class="snapshot" id="date"></span>
+</header>
+<div class="work">
+<nav aria-label="Pull requests">
+ <label for="search">Find a pull request</label>
+ <input autocomplete="off" id="search" type="search" placeholder="Name or number">
+ <div class="navline"><select id="filter" aria-label="Filter pull requests"><option value="">All states</option><option value="Open">Open</option><option value="Merged">Merged</option><option value="Closed">Closed</option><option value="Waiting for approval">Waiting for approval</option><option value="Failed checks">Failed checks</option></select><span id="count" role="status"></span></div>
+ <div id="list"></div>
+</nav>
+<main>
+ <div id="empty" hidden><h1>No matching pull requests</h1><p>Try another number or reset the filters.</p><button type="button" id="reset">Reset filters</button></div>
+ <div id="record">
+  <div class="where"><a id="project" target="_blank" rel="noopener noreferrer" href="#"></a><span id="state"></span></div>
+  <h1 id="title" tabindex="-1"></h1>
+  <section class="report wide spaced" id="grid" aria-label="Review details">
+   <section id="checks" class="slot checks"><h2>Checks</h2><div id="result"></div><div id="strips"></div><button id="jobs" type="button" aria-controls="details" aria-expanded="false">See jobs</button></section>
+   <section id="review" class="slot review"><h2>Discussion</h2><div id="comment"></div><p id="reviewstat"></p><a target="_blank" rel="noopener noreferrer" id="discussion" href="#">Open discussion</a></section>
+   <section id="change" class="slot change"><h2>Code</h2><div class="code-row"><span>Base branch</span><strong id="base"></strong></div><div class="code-row"><span>Commit</span><a target="_blank" rel="noopener noreferrer" href="#" id="sha"></a></div><a target="_blank" rel="noopener noreferrer" id="files" href="#">Review files</a></section>
+   <section id="next" class="slot next"><h2>Next step</h2><p id="status"></p><a target="_blank" rel="noopener noreferrer" id="url" href="#">Open on GitHub</a></section>
+  </section>
+  <section id="details" tabindex="-1" hidden><h2>Check results</h2><div id="joblist"></div></section>
+ </div>
+</main>
+</div>
+<footer><span>Saved GitHub data. Open the pull request for live updates.</span> <button id="measure" type="button" aria-pressed="false">Measure gaps</button><div id="readout" role="status"></div></footer>
+</div>
+<noscript>Enable JavaScript to browse the saved pull requests.</noscript>
+<script>var dataset=__DATA__;</script>
+<script>__APP__</script>
+</body></html>

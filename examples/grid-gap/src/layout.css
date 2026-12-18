@@ -1,0 +1,15 @@
+/* The detail component selects panels by their role in this view. */
+.report.spaced.wide {
+  display: grid;
+  grid-template:
+      "checks discussion" 182px
+      "change next" 162px / 1fr 1fr;
+}
+.checks { grid-area: checks; }
+.review { grid-area: discussion; }
+.change { grid-area: change; }
+.next { grid-area: next; }
+@media (max-width: 670px) {
+  .report.spaced.wide { display: block; }
+  .slot { margin-bottom: 16px; }
+}
