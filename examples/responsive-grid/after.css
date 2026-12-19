@@ -1,0 +1,94 @@
+* {box-sizing:border-box}
+html,body {padding:0;margin:0;color:#162d35;background:#f4f4ef;font-family:"Segoe UI",Arial,sans-serif;font-size:16px}
+body {border-top:5px solid #136d61}
+main,footer {display:block;width:92%;max-width:1160px;margin:0 auto}
+header {padding:26px 0 22px;border-bottom:1px solid #c5cfca}
+strong,.code {letter-spacing:1.6px;font-size:12px;font-weight:700;text-transform:uppercase;color:#11665d}
+h1,h2,h3,p {margin:0}
+h1 {font-size:32px;letter-spacing:-1.1px;line-height:1.2;margin-top:6px}
+h2 {font-size:18px;font-weight:600;margin-bottom:12px}
+h2 span,footer p {color:#505e60;font-size:14px;font-weight:400}
+h2 span {margin-left:12px}
+section {margin:26px 0}
+article {display:block;margin:0 5px;background:white;padding:16px 22px;border:1px solid #d1dbd6;border-radius:9px}
+.lane {margin:0 -5px}
+.lane__route {background:#e1ebe6;border-color:#ceded6}
+.lane__stop {color:#fff;background:#155e55;border-color:#155e55}
+.lane__stop strong {color:#bae2d4}
+h3 {font-size:24px;letter-spacing:-.5px;font-weight:600;margin:9px 0 2px}
+time {font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+p {margin-top:6px}
+nav {float:right;margin-top:14px}
+button {color:#154a44;background:transparent;font:inherit;font-size:14px;padding:9px 15px;border:1px solid #9bb8ac;border-radius:6px;cursor:pointer}
+button[aria-pressed="true"] {background:#1c4841;color:#fff;border-color:#1c4841}
+footer {padding:8px 0 22px;border-top:1px solid #c5cfca}
+@media screen and (max-width: 670px) {
+  nav {float:none;margin:0 0 18px}
+  article {font-size:13px;padding:12px}
+  h1 {font-size:26px}
+  h3 {font-size:18px}
+  h2 span {margin:4px 0 0;display:block}
+  time {font-size:16px}
+  .code,strong {font-size:11px}
+}
+
+.lane {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  -ms-grid-rows: 154px;
+  grid-template-rows: 154px;
+      grid-template-areas: "depot route";
+}
+@media screen and (min-width: 992px) {
+  .lane {
+    -ms-grid-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas: "depot route stop";
+  }
+}
+.lane--return {
+      grid-template-areas: "route depot";
+}
+@media screen and (min-width: 992px) {
+  .lane--return {
+        grid-template-areas: "stop route depot";
+  }
+}
+.lane__depot {
+  -ms-grid-row: 1;
+  -ms-grid-column: 1;
+  grid-area: depot;
+}
+.lane--return > .lane__depot {-ms-grid-row: 1;-ms-grid-column: 2;
+}
+.lane__route {
+  -ms-grid-row: 1;
+  -ms-grid-column: 2;
+  grid-area: route;
+}
+.lane--return > .lane__route {-ms-grid-row: 1;-ms-grid-column: 1;
+}
+.lane__stop {
+  display: none;
+}
+@media screen and (min-width: 992px) {
+  .lane__stop {
+    display: block;
+    grid-area: stop;
+  }
+}
+@media screen and (min-width: 992px) {
+  .lane__depot {-ms-grid-row: 1;-ms-grid-column: 1;
+  }
+  .lane--return > .lane__depot {-ms-grid-row: 1;-ms-grid-column: 3;
+  }
+  .lane__route {-ms-grid-row: 1;-ms-grid-column: 2;
+  }
+  .lane--return > .lane__route {-ms-grid-row: 1;-ms-grid-column: 2;
+  }
+  .lane__stop {-ms-grid-row: 1;-ms-grid-column: 3;
+  }
+  .lane--return > .lane__stop {-ms-grid-row: 1;-ms-grid-column: 1;
+  }}

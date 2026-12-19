@@ -1,0 +1,35 @@
+.lane {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 154px;
+  grid-template-areas: "depot route";
+}
+@media screen and (min-width: 992px) {
+  .lane {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "depot route stop";
+  }
+}
+.lane--return {
+  grid-template-areas: "route depot";
+}
+@media screen and (min-width: 992px) {
+  .lane--return {
+    grid-template-areas: "stop route depot";
+  }
+}
+.lane__depot {
+  grid-area: depot;
+}
+.lane__route {
+  grid-area: route;
+}
+.lane__stop {
+  display: none;
+}
+@media screen and (min-width: 992px) {
+  .lane__stop {
+    display: block;
+    grid-area: stop;
+  }
+}
